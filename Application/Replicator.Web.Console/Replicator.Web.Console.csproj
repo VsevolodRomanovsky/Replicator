@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Abstractions\Application.Base\Application.Base.csproj" />
+      <ProjectReference Include="..\..\Common\Extensions\Extensions.csproj" />
+      <ProjectReference Include="..\..\Common\Logging\Logging.csproj" />
+      <ProjectReference Include="..\..\Common\Mappings\Mappings.csproj" />
+      <ProjectReference Include="..\..\Core\Domain\Domain.csproj" />
+      <ProjectReference Include="..\Replicator.Rules\Replicator.Rules.csproj" />
+      <ProjectReference Include="..\Replicator\Replicator.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Handlers\AppObjectDefItem\Queries\GetAppObjectDefItemList\" />
+      <Folder Include="Handlers\AppObject\Queries\" />
+    </ItemGroup>
+
+</Project>

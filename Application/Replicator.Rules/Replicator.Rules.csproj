@@ -1,0 +1,33 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <!-- Генерация XML-документации -->
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <NoWarn>$(NoWarn);1591</NoWarn>
+    </PropertyGroup>
+
+
+    <ItemGroup>
+        <PackageReference Include="AutoMapper" Version="13.0.1" />
+        <PackageReference Include="MediatR" Version="12.5.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="Abstractions\DTOs\" />
+      <Folder Include="Abstractions\Mappers\" />
+      <Folder Include="Abstractions\ViewModels\" />
+      <Folder Include="Features\GetCombinedAttributes\" />
+      <Folder Include="Mappers\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\Abstractions\Application.Base\Application.Base.csproj" />
+      <ProjectReference Include="..\..\Common\Logging\Logging.csproj" />
+      <ProjectReference Include="..\..\Common\Mappings\Mappings.csproj" />
+      <ProjectReference Include="..\..\Core\Domain\Domain.csproj" />
+    </ItemGroup>
+
+</Project>
